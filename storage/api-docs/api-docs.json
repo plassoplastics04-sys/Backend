@@ -1,0 +1,1798 @@
+{
+    "openapi": "3.0.0",
+    "info": {
+        "title": "My First API",
+        "version": "0.1"
+    },
+    "paths": {
+        "/plasso-plastic/api/v2/scrap-type/": {
+            "get": {
+                "tags": [
+                    "Master Api ( These Api's doesn't required any type of Authentication)"
+                ],
+                "summary": "scrap-type",
+                "description": "Multiple status values can be provided with comma separated string",
+                "operationId": "ab4a7a947ef76245715448f994ee52ec",
+                "responses": {
+                    "200": {
+                        "description": "Successful operation"
+                    }
+                }
+            }
+        },
+        "/plasso-plastic/api/v2/scrap-form/": {
+            "get": {
+                "tags": [
+                    "Master Api ( These Api's doesn't required any type of Authentication)"
+                ],
+                "summary": "scrap-form",
+                "description": "Multiple status values can be provided with comma separated string",
+                "operationId": "45f090ecfccadbd7a48ff6a9b5856d56",
+                "responses": {
+                    "200": {
+                        "description": "Successful operation"
+                    }
+                }
+            }
+        },
+        "/plasso-plastic/api/v2/application/": {
+            "get": {
+                "tags": [
+                    "Master Api ( These Api's doesn't required any type of Authentication)"
+                ],
+                "summary": "application",
+                "description": "Multiple status values can be provided with comma separated string",
+                "operationId": "18f0fa2e37327cc402d415877622db6b",
+                "responses": {
+                    "200": {
+                        "description": "Successful operation"
+                    }
+                }
+            }
+        },
+        "/plasso-plastic/api/v2/help-support/": {
+            "get": {
+                "tags": [
+                    "Master Api ( These Api's doesn't required any type of Authentication)"
+                ],
+                "summary": "help-support",
+                "description": "Multiple status values can be provided with comma separated string",
+                "operationId": "b87fa710d653fbcee49b3d3b706838f5",
+                "responses": {
+                    "200": {
+                        "description": "Successful operation"
+                    }
+                }
+            }
+        },
+        "/plasso-plastic/api/v2/quantity-unit/": {
+            "get": {
+                "tags": [
+                    "Master Api ( These Api's doesn't required any type of Authentication)"
+                ],
+                "summary": "quantity-unit",
+                "description": "Multiple status values can be provided with comma separated string",
+                "operationId": "625c0b88d8b7fb2dbfe12295539e6cd0",
+                "responses": {
+                    "200": {
+                        "description": "Successful operation"
+                    }
+                }
+            }
+        },
+        "/plasso-plastic/api/v2/seller/chat/send-message/": {
+            "post": {
+                "tags": [
+                    "Seller"
+                ],
+                "summary": "chat/send-message",
+                "description": "Multiple status values can be provided with comma separated string",
+                "operationId": "sendMessage_seller",
+                "parameters": [
+                    {
+                        "name": "request_id",
+                        "in": "query",
+                        "description": "Enter Valid Request Id for getting details of Order",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "name": "message",
+                        "in": "query",
+                        "description": "Enter your message",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Successful operation"
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/plasso-plastic/api/v2/seller/chat/list/": {
+            "post": {
+                "tags": [
+                    "Seller"
+                ],
+                "summary": "chat/list",
+                "description": "Multiple status values can be provided with comma separated string",
+                "operationId": "chatList_seller",
+                "parameters": [
+                    {
+                        "name": "request_id",
+                        "in": "query",
+                        "description": "Enter Valid Request Id for getting Chat details of Order",
+                        "required": false,
+                        "explode": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Successful operation"
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/plasso-plastic/api/v2/seller/chat/details/": {
+            "post": {
+                "tags": [
+                    "Seller"
+                ],
+                "summary": "chat/details_seller",
+                "description": "Multiple status values can be provided with comma separated string",
+                "operationId": "chatDetail_seller",
+                "parameters": [
+                    {
+                        "name": "request_id",
+                        "in": "query",
+                        "description": "Enter Valid Request Id for getting Chat details of Order",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Successful operation"
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/plasso-plastic/api/v2/login/": {
+            "post": {
+                "tags": [
+                    "Login"
+                ],
+                "summary": "Mobile_login",
+                "description": "Multiple status values can be provided with comma separated string",
+                "operationId": "login",
+                "parameters": [
+                    {
+                        "name": "user_type",
+                        "in": "query",
+                        "description": "Enter User Type [ 1 => Seller , 2 => User/Buyer ]",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "name": "mobile_no",
+                        "in": "query",
+                        "description": "Enter Mobile Number in proper format (must be 10 digits)",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Successful operation"
+                    },
+                    "401": {
+                        "description": "Unauthenticated"
+                    },
+                    "422": {
+                        "description": "The mobile no format is invalid."
+                    }
+                }
+            }
+        },
+        "/plasso-plastic/api/v2/seller/contact-us/": {
+            "post": {
+                "tags": [
+                    "Seller"
+                ],
+                "summary": "contact-us",
+                "description": "Multiple status values can be provided with comma separated string",
+                "operationId": "contactUs_seller",
+                "parameters": [
+                    {
+                        "name": "query",
+                        "in": "query",
+                        "description": "Enter your Query",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    {
+                        "name": "call_opted",
+                        "in": "query",
+                        "description": "Enter Call opted value (must 0 be or 1)",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Successful operation"
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/plasso-plastic/api/v2/seller/edit-profile/": {
+            "post": {
+                "tags": [
+                    "Seller"
+                ],
+                "summary": "Edit Profile Buyer",
+                "description": "Multiple status values can be provided with comma separated string",
+                "operationId": "editProfile_seller",
+                "parameters": [
+                    {
+                        "name": "name",
+                        "in": "query",
+                        "description": "Enter Name",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    {
+                        "name": "email",
+                        "in": "query",
+                        "description": "Enter email id (must containing @ and . )",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    {
+                        "name": "company_name",
+                        "in": "query",
+                        "description": "Enter Company Name",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    {
+                        "name": "pan_no",
+                        "in": "query",
+                        "description": "Enter Pan No.",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    {
+                        "name": "gst_no",
+                        "in": "query",
+                        "description": "Enter GST No.",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    {
+                        "name": "mobile_no",
+                        "in": "query",
+                        "description": "Enter the mobile no. in proper format (must be 10 digits)",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "multipart/form-data": {
+                            "schema": {
+                                "properties": {
+                                    "item_image": {
+                                        "description": "Image to upload",
+                                        "type": "file"
+                                    }
+                                },
+                                "type": "object"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "Successful operation"
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/plasso-plastic/api/v2/seller/get-profile/": {
+            "get": {
+                "tags": [
+                    "Seller"
+                ],
+                "summary": "get-profile_seller",
+                "description": "Multiple status values can be provided with comma separated string",
+                "operationId": "8dceee1c325b6fc7d5d8e4ea04aa70ac",
+                "responses": {
+                    "200": {
+                        "description": "Successful operation"
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/plasso-plastic/api/v2/seller/home/": {
+            "post": {
+                "tags": [
+                    "Seller"
+                ],
+                "summary": "home",
+                "description": "Multiple status values can be provided with comma separated string",
+                "operationId": "home_seller",
+                "parameters": [
+                    {
+                        "name": "latitude",
+                        "in": "query",
+                        "description": "Enter latitude",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "number"
+                        }
+                    },
+                    {
+                        "name": "longitude",
+                        "in": "query",
+                        "description": "Enter longitude",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "number"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Successful operation"
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/plasso-plastic/api/v2/seller/device-token/": {
+            "post": {
+                "tags": [
+                    "Seller"
+                ],
+                "summary": "device-token",
+                "description": "Multiple status values can be provided with comma separated string",
+                "operationId": "getDeviceToken_seller",
+                "parameters": [
+                    {
+                        "name": "device_token",
+                        "in": "query",
+                        "description": "Enter Device token",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Successful operation"
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/plasso-plastic/api/v2/seller/notification/": {
+            "get": {
+                "tags": [
+                    "Seller"
+                ],
+                "summary": "notification_seller",
+                "description": "Multiple status values can be provided with comma separated string",
+                "operationId": "7be9c9c91418f6276b3329a095e8032d",
+                "responses": {
+                    "200": {
+                        "description": "Successful operation"
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/plasso-plastic/api/v2/seller/item-details/": {
+            "post": {
+                "tags": [
+                    "Seller"
+                ],
+                "summary": "item-details",
+                "description": "Multiple status values can be provided with comma separated string",
+                "operationId": "getItemDetails",
+                "parameters": [
+                    {
+                        "name": "request_id",
+                        "in": "query",
+                        "description": "Enter Valid Request Id for getting details of Order",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Successful operation"
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/plasso-plastic/api/v2/seller/view-all-item/": {
+            "post": {
+                "tags": [
+                    "Seller"
+                ],
+                "summary": "view-all-item",
+                "description": "Multiple status values can be provided with comma separated string",
+                "operationId": "viewAllItem",
+                "parameters": [
+                    {
+                        "name": "latitude",
+                        "in": "query",
+                        "description": "Enter latitude",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "number"
+                        }
+                    },
+                    {
+                        "name": "longitude",
+                        "in": "query",
+                        "description": "Enter longitude",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "number"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Successful operation"
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/plasso-plastic/api/v2/seller/request-now/": {
+            "post": {
+                "tags": [
+                    "Seller"
+                ],
+                "summary": "request-now",
+                "description": "Multiple status values can be provided with comma separated string",
+                "operationId": "requestNow_seller",
+                "parameters": [
+                    {
+                        "name": "request_id",
+                        "in": "query",
+                        "description": "Enter Valid Request Id for getting details of product",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "name": "quantity",
+                        "in": "query",
+                        "description": "Enter Quantity",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "number"
+                        }
+                    },
+                    {
+                        "name": "price",
+                        "in": "query",
+                        "description": "Enter Price ",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "number"
+                        }
+                    },
+                    {
+                        "name": "latitude",
+                        "in": "query",
+                        "description": "Enter latitude",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "number"
+                        }
+                    },
+                    {
+                        "name": "longitude",
+                        "in": "query",
+                        "description": "Enter longitude",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "number"
+                        }
+                    },
+                    {
+                        "name": "address",
+                        "in": "query",
+                        "description": "Enter address",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Successful operation"
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/plasso-plastic/api/v2/seller/product/status/": {
+            "post": {
+                "tags": [
+                    "Seller"
+                ],
+                "summary": "product/status",
+                "description": "Multiple status values can be provided with comma separated string",
+                "operationId": "productStatus",
+                "parameters": [
+                    {
+                        "name": "order_status_type",
+                        "in": "query",
+                        "description": "Enter Valid Order Status Type for getting status [It should be (1=>Request Status, 2=> Ongoing Request Status ,3=>History)]",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Successful operation"
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/plasso-plastic/api/v2/seller/product/status-details/": {
+            "post": {
+                "tags": [
+                    "Seller"
+                ],
+                "summary": "status-details",
+                "description": "Multiple status values can be provided with comma separated string",
+                "operationId": "productStatusDetails",
+                "parameters": [
+                    {
+                        "name": "request_id",
+                        "in": "query",
+                        "description": "Enter Valid Request Id for getting details of Order",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Successful operation"
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/plasso-plastic/api/v2/seller/custom-product/": {
+            "post": {
+                "tags": [
+                    "Seller"
+                ],
+                "summary": "custom-product",
+                "description": "Multiple status values can be provided with comma separated string",
+                "operationId": "customProduct",
+                "parameters": [
+                    {
+                        "name": "scrap_type_id",
+                        "in": "query",
+                        "description": "Enter Scrap Type Id (must be valid & exists in Scrap Types)",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "name": "scrap_form_id",
+                        "in": "query",
+                        "description": "Enter Scrap Form Id (must be valid & exists in Scrap Forms)",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "name": "scrap_color",
+                        "in": "query",
+                        "description": "Enter Scrap Color",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    {
+                        "name": "quantity",
+                        "in": "query",
+                        "description": "Enter Quantity",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "number"
+                        }
+                    },
+                    {
+                        "name": "quantity_unit_id",
+                        "in": "query",
+                        "description": "Enter Quantity Unit Id (must be valid & exists in Quantity Units)",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "name": "wash_type",
+                        "in": "query",
+                        "description": "Enter Wash type (wash_type should be 0 or 1)",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "name": "moisture",
+                        "in": "query",
+                        "description": "Enter moisture ",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "name": "shortage",
+                        "in": "query",
+                        "description": "Enter shortage ",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "name": "additional_information",
+                        "in": "query",
+                        "description": "Enter the Additional information (optional)",
+                        "required": false,
+                        "explode": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    {
+                        "name": "application",
+                        "in": "query",
+                        "description": "Enter the application",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    {
+                        "name": "price",
+                        "in": "query",
+                        "description": "Enter Price ",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "number"
+                        }
+                    },
+                    {
+                        "name": "supply_type",
+                        "in": "query",
+                        "description": "Enter String (must be [Ongoing , One Time]) ",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    {
+                        "name": "latitude",
+                        "in": "query",
+                        "description": "Enter latitude",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "number"
+                        }
+                    },
+                    {
+                        "name": "longitude",
+                        "in": "query",
+                        "description": "Enter longitude",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "number"
+                        }
+                    }
+                ],
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "multipart/form-data": {
+                            "schema": {
+                                "properties": {
+                                    "images": {
+                                        "description": "Image to upload",
+                                        "type": "file"
+                                    }
+                                },
+                                "type": "object"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "Successful operation"
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/plasso-plastic/api/v2/seller/rating-review/": {
+            "post": {
+                "tags": [
+                    "Seller"
+                ],
+                "summary": "rating-review",
+                "description": "Multiple status values can be provided with comma separated string",
+                "operationId": "ratingAndReview_seller",
+                "parameters": [
+                    {
+                        "name": "request_id",
+                        "in": "query",
+                        "description": "Enter Valid Request Id for getting details of Order",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "name": "transaction",
+                        "in": "query",
+                        "description": "Enter transaction",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "number"
+                        }
+                    },
+                    {
+                        "name": "quality_of_order",
+                        "in": "query",
+                        "description": "Enter quality_of_order",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "number"
+                        }
+                    },
+                    {
+                        "name": "delivery",
+                        "in": "query",
+                        "description": "Enter delivery",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "number"
+                        }
+                    },
+                    {
+                        "name": "others",
+                        "in": "query",
+                        "description": "Enter others",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "number"
+                        }
+                    },
+                    {
+                        "name": "review",
+                        "in": "query",
+                        "description": "Enter review",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Successful operation"
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/plasso-plastic/api/v2/user/chat/send-message/": {
+            "post": {
+                "tags": [
+                    "Buyer / User"
+                ],
+                "summary": "chat/send-message",
+                "description": "Multiple status values can be provided with comma separated string",
+                "operationId": "sendMessage",
+                "parameters": [
+                    {
+                        "name": "request_id",
+                        "in": "query",
+                        "description": "Enter Valid Request Id for getting details of Order",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "name": "message",
+                        "in": "query",
+                        "description": "Enter your message",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Successful operation"
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/plasso-plastic/api/v2/user/chat/list/": {
+            "post": {
+                "tags": [
+                    "Buyer / User"
+                ],
+                "summary": "chat/list",
+                "description": "Multiple status values can be provided with comma separated string",
+                "operationId": "chatList",
+                "parameters": [
+                    {
+                        "name": "request_id",
+                        "in": "query",
+                        "description": "Enter Valid Request Id for getting Chat details of Order",
+                        "required": false,
+                        "explode": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Successful operation"
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/plasso-plastic/api/v2/user/chat/details/": {
+            "post": {
+                "tags": [
+                    "Buyer / User"
+                ],
+                "summary": "chat/details",
+                "description": "Multiple status values can be provided with comma separated string",
+                "operationId": "chatDetail",
+                "parameters": [
+                    {
+                        "name": "request_id",
+                        "in": "query",
+                        "description": "Enter Valid Request Id for getting Chat details of Order",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Successful operation"
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/plasso-plastic/api/v2/user/contact-us/": {
+            "post": {
+                "tags": [
+                    "Buyer / User"
+                ],
+                "summary": "contact-us",
+                "description": "Multiple status values can be provided with comma separated string",
+                "operationId": "contactUs",
+                "parameters": [
+                    {
+                        "name": "query",
+                        "in": "query",
+                        "description": "Enter your Query",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    {
+                        "name": "call_opted",
+                        "in": "query",
+                        "description": "Enter Call opted value (must 0 be or 1)",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Successful operation"
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/plasso-plastic/api/v2/user/edit-profile/": {
+            "post": {
+                "tags": [
+                    "Buyer / User"
+                ],
+                "summary": "Edit Profile Buyer",
+                "description": "Multiple status values can be provided with comma separated string",
+                "operationId": "editProfile",
+                "parameters": [
+                    {
+                        "name": "name",
+                        "in": "query",
+                        "description": "Enter Name",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    {
+                        "name": "email",
+                        "in": "query",
+                        "description": "Enter email id (must containing @ and . )",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    {
+                        "name": "company_name",
+                        "in": "query",
+                        "description": "Enter Company Name",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    {
+                        "name": "pan_no",
+                        "in": "query",
+                        "description": "Enter Pan No.",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    {
+                        "name": "gst_no",
+                        "in": "query",
+                        "description": "Enter GST No.",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    {
+                        "name": "mobile_no",
+                        "in": "query",
+                        "description": "Enter the mobile no. in proper format (must be 10 digits)",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "multipart/form-data": {
+                            "schema": {
+                                "properties": {
+                                    "item_image": {
+                                        "description": "Image to upload",
+                                        "type": "file"
+                                    }
+                                },
+                                "type": "object"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "Successful operation"
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/plasso-plastic/api/v2/user/home/": {
+            "post": {
+                "tags": [
+                    "Buyer / User"
+                ],
+                "summary": "home",
+                "description": "Multiple status values can be provided with comma separated string",
+                "operationId": "home",
+                "parameters": [
+                    {
+                        "name": "latitude",
+                        "in": "query",
+                        "description": "Enter latitude",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "number"
+                        }
+                    },
+                    {
+                        "name": "longitude",
+                        "in": "query",
+                        "description": "Enter longitude",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "number"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Successful operation"
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/plasso-plastic/api/v2/user/view-all-product/": {
+            "post": {
+                "tags": [
+                    "Buyer / User"
+                ],
+                "summary": "view-all-product",
+                "description": "Multiple status values can be provided with comma separated string",
+                "operationId": "viewAllProduct",
+                "parameters": [
+                    {
+                        "name": "latitude",
+                        "in": "query",
+                        "description": "Enter latitude",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "number"
+                        }
+                    },
+                    {
+                        "name": "longitude",
+                        "in": "query",
+                        "description": "Enter longitude",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "number"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Successful operation"
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/plasso-plastic/api/v2/user/product-details/": {
+            "post": {
+                "tags": [
+                    "Buyer / User"
+                ],
+                "summary": "product-details",
+                "description": "Multiple status values can be provided with comma separated string",
+                "operationId": "getProductDetails",
+                "parameters": [
+                    {
+                        "name": "request_id",
+                        "in": "query",
+                        "description": "Enter Valid Request Id for getting details of product",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Successful operation"
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/plasso-plastic/api/v2/user/request-now/": {
+            "post": {
+                "tags": [
+                    "Buyer / User"
+                ],
+                "summary": "request-now",
+                "description": "Multiple status values can be provided with comma separated string",
+                "operationId": "requestNow",
+                "parameters": [
+                    {
+                        "name": "request_id",
+                        "in": "query",
+                        "description": "Enter Valid Request Id for getting details of product",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "name": "quantity",
+                        "in": "query",
+                        "description": "Enter Quantity",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "number"
+                        }
+                    },
+                    {
+                        "name": "price",
+                        "in": "query",
+                        "description": "Enter Price ",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "number"
+                        }
+                    },
+                    {
+                        "name": "latitude",
+                        "in": "query",
+                        "description": "Enter latitude",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "number"
+                        }
+                    },
+                    {
+                        "name": "longitude",
+                        "in": "query",
+                        "description": "Enter longitude",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "number"
+                        }
+                    },
+                    {
+                        "name": "address",
+                        "in": "query",
+                        "description": "Enter address",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Successful operation"
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/plasso-plastic/api/v2/user/device-token/": {
+            "post": {
+                "tags": [
+                    "Buyer / User"
+                ],
+                "summary": "device-token",
+                "description": "Multiple status values can be provided with comma separated string",
+                "operationId": "getDeviceToken",
+                "parameters": [
+                    {
+                        "name": "device_token",
+                        "in": "query",
+                        "description": "Enter Device token",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Successful operation"
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/plasso-plastic/api/v2/user/notification/": {
+            "get": {
+                "tags": [
+                    "Buyer / User"
+                ],
+                "summary": "notification",
+                "description": "Multiple status values can be provided with comma separated string",
+                "operationId": "b910fe6b68546c4cf1e97dd8b6e77aeb",
+                "responses": {
+                    "200": {
+                        "description": "Successful operation"
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/plasso-plastic/api/v2/user/order-status/": {
+            "post": {
+                "tags": [
+                    "Buyer / User"
+                ],
+                "summary": "order-status",
+                "description": "Multiple status values can be provided with comma separated string",
+                "operationId": "orderStatus",
+                "parameters": [
+                    {
+                        "name": "order_status_type",
+                        "in": "query",
+                        "description": "Enter Valid Order Status Type for getting status [It should be (1=>Request Status, 2=> Ongoing Request Status ,3=>History)]",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Successful operation"
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/plasso-plastic/api/v2/user/order-details/": {
+            "post": {
+                "tags": [
+                    "Buyer / User"
+                ],
+                "summary": "order-details",
+                "description": "Multiple status values can be provided with comma separated string",
+                "operationId": "orderDetails",
+                "parameters": [
+                    {
+                        "name": "request_id",
+                        "in": "query",
+                        "description": "Enter Valid Request Id for getting details of Order",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Successful operation"
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/plasso-plastic/api/v2/user/custom-add-request/": {
+            "post": {
+                "tags": [
+                    "Buyer / User"
+                ],
+                "summary": "custom-add-request",
+                "description": "Multiple status values can be provided with comma separated string",
+                "operationId": "addOrderRequest",
+                "parameters": [
+                    {
+                        "name": "scrap_type_id",
+                        "in": "query",
+                        "description": "Enter Scrap Type Id (must be valid & exists in Scrap Types)",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "name": "scrap_form_id",
+                        "in": "query",
+                        "description": "Enter Scrap Form Id (must be valid & exists in Scrap Forms)",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "name": "scrap_color",
+                        "in": "query",
+                        "description": "Enter Scrap Color",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    {
+                        "name": "quantity",
+                        "in": "query",
+                        "description": "Enter Quantity",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "number"
+                        }
+                    },
+                    {
+                        "name": "quantity_unit_id",
+                        "in": "query",
+                        "description": "Enter Quantity Unit Id (must be valid & exists in Quantity Units)",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "name": "wash_type",
+                        "in": "query",
+                        "description": "Enter Wash type (wash_type should be 0 or 1)",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "name": "moisture",
+                        "in": "query",
+                        "description": "Enter moisture ",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "name": "shortage",
+                        "in": "query",
+                        "description": "Enter shortage ",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "name": "additional_information",
+                        "in": "query",
+                        "description": "Enter the Additional information (optional)",
+                        "required": false,
+                        "explode": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    {
+                        "name": "application",
+                        "in": "query",
+                        "description": "Enter the application",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    {
+                        "name": "price",
+                        "in": "query",
+                        "description": "Enter Price ",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "number"
+                        }
+                    },
+                    {
+                        "name": "supply_type",
+                        "in": "query",
+                        "description": "Enter String (must be [Ongoing , One Time]) ",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    {
+                        "name": "latitude",
+                        "in": "query",
+                        "description": "Enter latitude",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "number"
+                        }
+                    },
+                    {
+                        "name": "longitude",
+                        "in": "query",
+                        "description": "Enter longitude",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "number"
+                        }
+                    }
+                ],
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "multipart/form-data": {
+                            "schema": {
+                                "properties": {
+                                    "file": {
+                                        "description": "Image to upload",
+                                        "type": "file"
+                                    }
+                                },
+                                "type": "object"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "Successful operation"
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/plasso-plastic/api/v2/user/rating-review/": {
+            "post": {
+                "tags": [
+                    "Buyer / User"
+                ],
+                "summary": "rating-review",
+                "description": "Multiple status values can be provided with comma separated string",
+                "operationId": "ratingAndReview",
+                "parameters": [
+                    {
+                        "name": "request_id",
+                        "in": "query",
+                        "description": "Enter Valid Request Id for getting details of Order",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "integer"
+                        }
+                    },
+                    {
+                        "name": "transaction",
+                        "in": "query",
+                        "description": "Enter transaction",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "number"
+                        }
+                    },
+                    {
+                        "name": "quality_of_order",
+                        "in": "query",
+                        "description": "Enter quality_of_order",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "number"
+                        }
+                    },
+                    {
+                        "name": "delivery",
+                        "in": "query",
+                        "description": "Enter delivery",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "number"
+                        }
+                    },
+                    {
+                        "name": "others",
+                        "in": "query",
+                        "description": "Enter others",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "number"
+                        }
+                    },
+                    {
+                        "name": "review",
+                        "in": "query",
+                        "description": "Enter review",
+                        "required": true,
+                        "explode": true,
+                        "schema": {
+                            "type": "string"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Successful operation"
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        }
+    },
+    "components": {
+        "securitySchemes": {
+            "bearerAuth": {
+                "type": "http",
+                "name": "bearerAuth",
+                "in": "header",
+                "bearerFormat": "JWT",
+                "scheme": "bearer"
+            }
+        }
+    }
+}
